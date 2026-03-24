@@ -1,0 +1,508 @@
+[
+    {
+        "id": "ST116",
+        "label": "广州东站",
+        "line": 1,
+        "traffic": 1000000,
+        "isTransfer": false,
+        "x": 240,
+        "y": 0
+    },
+    {
+        "id": "ST115",
+        "label": "体育中心",
+        "line": 1,
+        "traffic": 72000,
+        "isTransfer": true,
+        "x": 0,
+        "y": 0
+    },
+    {
+        "id": "ST113",
+        "label": "杨箕",
+        "line": 1,
+        "traffic": 6800,
+        "isTransfer": false,
+        "x": -180,
+        "y": 0
+    },
+    {
+        "id": "ST112",
+        "label": "东山口",
+        "line": 1,
+        "traffic": 65000,
+        "isTransfer": false,
+        "x": -400,
+        "y": 0
+    },
+    {
+        "id": "ST111",
+        "label": "烈士陵园",
+        "line": 1,
+        "traffic": 58000,
+        "isTransfer": false,
+        "x": -560,
+        "y": 0
+    },
+    {
+        "id": "ST110",
+        "label": "农讲所",
+        "line": 1,
+        "traffic": 5500,
+        "isTransfer": false,
+        "x": -700,
+        "y": 0
+    },
+    {
+        "id": "ST109",
+        "label": "公园前",
+        "line": 1,
+        "traffic": 90000,
+        "isTransfer": true,
+        "x": -880,
+        "y": 0
+    },
+    {
+        "id": "ST108",
+        "label": "西门口",
+        "line": 1,
+        "traffic": 0,
+        "isTransfer": false,
+        "x": -1000,
+        "y": 0
+    },
+    {
+        "id": "ST107",
+        "label": "陈家祠",
+        "line": 1,
+        "traffic": 62000,
+        "isTransfer": false,
+        "x": -1160,
+        "y": 0
+    },
+    {
+        "id": "ST106",
+        "label": "长寿路",
+        "line": 1,
+        "traffic": 53000,
+        "isTransfer": false,
+        "x": -1300,
+        "y": 0
+    },
+    {
+        "id": "ST105",
+        "label": "黄沙",
+        "line": 1,
+        "traffic": 5700,
+        "isTransfer": false,
+        "x": -1420,
+        "y": 0
+    },
+    {
+        "id": "ST104",
+        "label": "芳村",
+        "line": 1,
+        "traffic": 49000,
+        "isTransfer": false,
+        "x": -1620,
+        "y": 0
+    },
+    {
+        "id": "ST103",
+        "label": "花地湾",
+        "line": 1,
+        "traffic": 4200,
+        "isTransfer": false,
+        "x": -1840,
+        "y": 0
+    },
+    {
+        "id": "ST102",
+        "label": "坑口",
+        "line": 1,
+        "traffic": 38000,
+        "isTransfer": false,
+        "x": -2100,
+        "y": 0
+    },
+    {
+        "id": "ST101",
+        "label": "西朗",
+        "line": 1,
+        "traffic": 4500,
+        "isTransfer": false,
+        "x": -2400,
+        "y": 0
+    },
+    {
+        "id": "ST224",
+        "label": "嘉禾望岗",
+        "line": 2,
+        "traffic": 75000,
+        "isTransfer": false,
+        "x": -880,
+        "y": 1460
+    },
+    {
+        "id": "ST219",
+        "label": "白云公园",
+        "line": 2,
+        "traffic": 52000,
+        "isTransfer": false,
+        "x": -880,
+        "y": 1180
+    },
+    {
+        "id": "ST218",
+        "label": "飞翔公园",
+        "line": 2,
+        "traffic": 4800,
+        "isTransfer": false,
+        "x": -880,
+        "y": 940
+    },
+    {
+        "id": "ST217",
+        "label": "三元里",
+        "line": 2,
+        "traffic": 60000,
+        "isTransfer": false,
+        "x": -880,
+        "y": 740
+    },
+    {
+        "id": "ST216",
+        "label": "广州火车站",
+        "line": 2,
+        "traffic": 82000,
+        "isTransfer": false,
+        "x": -880,
+        "y": 480
+    },
+    {
+        "id": "ST215",
+        "label": "越秀公园",
+        "line": 2,
+        "traffic": 4500,
+        "isTransfer": false,
+        "x": -880,
+        "y": 320
+    },
+    {
+        "id": "ST214",
+        "label": "纪念堂",
+        "line": 2,
+        "traffic": 3800,
+        "isTransfer": false,
+        "x": -880,
+        "y": 140
+    },
+    {
+        "id": "ST212",
+        "label": "海珠广场",
+        "line": 2,
+        "traffic": 62000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -220
+    },
+    {
+        "id": "ST211",
+        "label": "市二宫",
+        "line": 2,
+        "traffic": 53000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -380
+    },
+    {
+        "id": "ST210",
+        "label": "江南西",
+        "line": 2,
+        "traffic": 5800,
+        "isTransfer": false,
+        "x": -880,
+        "y": -520
+    },
+    {
+        "id": "ST209",
+        "label": "昌岗",
+        "line": 2,
+        "traffic": 65000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -720
+    },
+    {
+        "id": "ST208",
+        "label": "江泰路",
+        "line": 2,
+        "traffic": 4200,
+        "isTransfer": false,
+        "x": -880,
+        "y": -960
+    },
+    {
+        "id": "ST207",
+        "label": "东晓南",
+        "line": 2,
+        "traffic": 48000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -1180
+    },
+    {
+        "id": "ST206",
+        "label": "南洲",
+        "line": 2,
+        "traffic": 5200,
+        "isTransfer": false,
+        "x": -880,
+        "y": -1460
+    },
+    {
+        "id": "ST205",
+        "label": "洛溪",
+        "line": 2,
+        "traffic": 45000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -1860
+    },
+    {
+        "id": "ST204",
+        "label": "南浦",
+        "line": 2,
+        "traffic": 38000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -2220
+    },
+    {
+        "id": "ST203",
+        "label": "会江",
+        "line": 2,
+        "traffic": 3200,
+        "isTransfer": false,
+        "x": -880,
+        "y": -2520
+    },
+    {
+        "id": "ST202",
+        "label": "石壁",
+        "line": 2,
+        "traffic": 35000,
+        "isTransfer": false,
+        "x": -880,
+        "y": -2860
+    },
+    {
+        "id": "ST201",
+        "label": "广州南站",
+        "line": 2,
+        "traffic": 7800,
+        "isTransfer": false,
+        "x": -880,
+        "y": -3240
+    },
+    {
+        "id": "ST301",
+        "label": "天河客运站",
+        "line": 3,
+        "traffic": 6800,
+        "isTransfer": false,
+        "x": 0,
+        "y": 1020
+    },
+    {
+        "id": "ST302",
+        "label": "五山",
+        "line": 3,
+        "traffic": 45000,
+        "isTransfer": false,
+        "x": 0,
+        "y": 720
+    },
+    {
+        "id": "ST303",
+        "label": "华师",
+        "line": 3,
+        "traffic": 5200,
+        "isTransfer": false,
+        "x": 0,
+        "y": 480
+    },
+    {
+        "id": "ST304",
+        "label": "岗顶",
+        "line": 3,
+        "traffic": 58000,
+        "isTransfer": false,
+        "x": 0,
+        "y": 300
+    },
+    {
+        "id": "ST305",
+        "label": "石牌桥",
+        "line": 3,
+        "traffic": 12000,
+        "isTransfer": false,
+        "x": 0,
+        "y": 140
+    },
+    {
+        "id": "ST307",
+        "label": "珠江新城",
+        "line": 3,
+        "traffic": 28000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -220
+    },
+    {
+        "id": "ST308",
+        "label": "猎德",
+        "line": 3,
+        "traffic": 45000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -480
+    },
+    {
+        "id": "ST309",
+        "label": "潭村",
+        "line": 3,
+        "traffic": 65000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -800
+    },
+    {
+        "id": "ST310",
+        "label": "天河公园",
+        "line": 3,
+        "traffic": 12000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -1160
+    },
+    {
+        "id": "ST311",
+        "label": "科韵路",
+        "line": 3,
+        "traffic": 38000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -1580
+    },
+    {
+        "id": "ST312",
+        "label": "车陂南",
+        "line": 3,
+        "traffic": 35000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -2040
+    },
+    {
+        "id": "ST313",
+        "label": "东圃",
+        "line": 3,
+        "traffic": 28000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -2420
+    },
+    {
+        "id": "ST314",
+        "label": "三溪",
+        "line": 3,
+        "traffic": 52000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -2820
+    },
+    {
+        "id": "ST315",
+        "label": "鱼珠",
+        "line": 3,
+        "traffic": 15000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -3260
+    },
+    {
+        "id": "ST316",
+        "label": "大沙地",
+        "line": 3,
+        "traffic": 58000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -3760
+    },
+    {
+        "id": "ST317",
+        "label": "下沙",
+        "line": 3,
+        "traffic": 12000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -4260
+    },
+    {
+        "id": "ST318",
+        "label": "裕丰围",
+        "line": 3,
+        "traffic": 38000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -4760
+    },
+    {
+        "id": "ST319",
+        "label": "双岗",
+        "line": 3,
+        "traffic": 35000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -5260
+    },
+    {
+        "id": "ST320",
+        "label": "南海神庙",
+        "line": 3,
+        "traffic": 28000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -5760
+    },
+    {
+        "id": "ST321",
+        "label": "夏园",
+        "line": 3,
+        "traffic": 52000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -6260
+    },
+    {
+        "id": "ST322",
+        "label": "南岗",
+        "line": 3,
+        "traffic": 15000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -6760
+    },
+    {
+        "id": "ST323",
+        "label": "沙村",
+        "line": 3,
+        "traffic": 58000,
+        "isTransfer": false,
+        "x": 0,
+        "y": -7260
+    },
+    { "id": "ST324", "label": "白江", "line": 3, "traffic": 12000, "isTransfer": false, "x": 0, "y": -7760 },
+            { "id": "ST325", "label": "新塘", "line": 3, "traffic": 38000, "isTransfer": false, "x": 0, "y": -8260 }
+]

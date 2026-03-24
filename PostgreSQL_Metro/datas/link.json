@@ -1,0 +1,289 @@
+[{
+            "from": "ST116",
+            "to": "ST115",
+            "line": 1,
+            "distance": 1.2
+        },
+        {
+            "from": "ST115",
+            "to": "ST113",
+            "line": 1,
+            "distance": 0.9
+        },
+        {
+            "from": "ST113",
+            "to": "ST112",
+            "line": 1,
+            "distance": 1.1
+        },
+        {
+            "from": "ST112",
+            "to": "ST111",
+            "line": 1,
+            "distance": 0.8
+        },
+        {
+            "from": "ST111",
+            "to": "ST110",
+            "line": 1,
+            "distance": 0.7
+        },
+        {
+            "from": "ST110",
+            "to": "ST109",
+            "line": 1,
+            "distance": 0.9
+        },
+        {
+            "from": "ST109",
+            "to": "ST108",
+            "line": 1,
+            "distance": 0.6
+        },
+        {
+            "from": "ST108",
+            "to": "ST107",
+            "line": 1,
+            "distance": 0.8
+        },
+        {
+            "from": "ST107",
+            "to": "ST106",
+            "line": 1,
+            "distance": 0.7
+        },
+        {
+            "from": "ST106",
+            "to": "ST105",
+            "line": 1,
+            "distance": 0.6
+        },
+        {
+            "from": "ST105",
+            "to": "ST104",
+            "line": 1,
+            "distance": 1.0
+        },
+        {
+            "from": "ST104",
+            "to": "ST103",
+            "line": 1,
+            "distance": 1.1
+        },
+        {
+            "from": "ST103",
+            "to": "ST102",
+            "line": 1,
+            "distance": 1.3
+        },
+        {
+            "from": "ST102",
+            "to": "ST101",
+            "line": 1,
+            "distance": 1.5
+        },
+        {
+            "from": "ST224",
+            "to": "ST219",
+            "line": 2,
+            "distance": 1.4
+        },
+        {
+            "from": "ST219",
+            "to": "ST218",
+            "line": 2,
+            "distance": 1.2
+        },
+        {
+            "from": "ST218",
+            "to": "ST217",
+            "line": 2,
+            "distance": 1.0
+        },
+        {
+            "from": "ST217",
+            "to": "ST216",
+            "line": 2,
+            "distance": 1.3
+        },
+        {
+            "from": "ST216",
+            "to": "ST215",
+            "line": 2,
+            "distance": 0.8
+        },
+        {
+            "from": "ST215",
+            "to": "ST214",
+            "line": 2,
+            "distance": 0.7
+        },
+        {
+            "from": "ST214",
+            "to": "ST109",
+            "line": 2,
+            "distance": 0.9
+        },
+        {
+            "from": "ST109",
+            "to": "ST212",
+            "line": 2,
+            "distance": 1.1
+        },
+        {
+            "from": "ST212",
+            "to": "ST211",
+            "line": 2,
+            "distance": 0.8
+        },
+        {
+            "from": "ST211",
+            "to": "ST210",
+            "line": 2,
+            "distance": 0.7
+        },
+        {
+            "from": "ST210",
+            "to": "ST209",
+            "line": 2,
+            "distance": 1.0
+        },
+        {
+            "from": "ST209",
+            "to": "ST208",
+            "line": 2,
+            "distance": 1.2
+        },
+        {
+            "from": "ST208",
+            "to": "ST207",
+            "line": 2,
+            "distance": 1.1
+        },
+        {
+            "from": "ST207",
+            "to": "ST206",
+            "line": 2,
+            "distance": 1.4
+        },
+        {
+            "from": "ST206",
+            "to": "ST205",
+            "line": 2,
+            "distance": 2.0
+        },
+        {
+            "from": "ST205",
+            "to": "ST204",
+            "line": 2,
+            "distance": 1.8
+        },
+        {
+            "from": "ST204",
+            "to": "ST203",
+            "line": 2,
+            "distance": 1.5
+        },
+        {
+            "from": "ST203",
+            "to": "ST202",
+            "line": 2,
+            "distance": 1.7
+        },
+        {
+            "from": "ST202",
+            "to": "ST201",
+            "line": 2,
+            "distance": 1.9
+        },
+        {
+            "from": "ST301",
+            "to": "ST302",
+            "line": 3,
+            "distance": 1.5
+        },
+        {
+            "from": "ST302",
+            "to": "ST303",
+            "line": 3,
+            "distance": 1.2
+        },
+        {
+            "from": "ST303",
+            "to": "ST304",
+            "line": 3,
+            "distance": 0.9
+        },
+        {
+            "from": "ST304",
+            "to": "ST305",
+            "line": 3,
+            "distance": 0.8
+        },
+        {
+            "from": "ST305",
+            "to": "ST115",
+            "line": 3,
+            "distance": 0.7
+        },
+        {
+            "from": "ST115",
+            "to": "ST307",
+            "line": 3,
+            "distance": 1.1
+        },
+        {
+            "from": "ST307",
+            "to": "ST308",
+            "line": 3,
+            "distance": 1.3
+        },
+        {
+            "from": "ST308",
+            "to": "ST309",
+            "line": 3,
+            "distance": 1.6
+        },
+        {
+            "from": "ST309",
+            "to": "ST310",
+            "line": 3,
+            "distance": 1.8
+        },
+        {
+            "from": "ST310",
+            "to": "ST311",
+            "line": 3,
+            "distance": 2.1
+        },
+        {
+            "from": "ST311",
+            "to": "ST312",
+            "line": 3,
+            "distance": 2.3
+        },
+        {
+            "from": "ST312",
+            "to": "ST313",
+            "line": 3,
+            "distance": 1.9
+        },
+        {
+            "from": "ST313",
+            "to": "ST314",
+            "line": 3,
+            "distance": 2.0
+        },
+        {
+            "from": "ST314",
+            "to": "ST315",
+            "line": 3,
+            "distance": 2.2
+        },
+        {
+            "from": "ST315",
+            "to": "ST316",
+            "line": 3,
+            "distance": 2.5
+        }
+]

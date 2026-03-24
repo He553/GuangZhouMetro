@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>广州地铁人流量监测系统</title>
+    <script>
+      // 检查登录状态
+      const user = localStorage.getItem('user')
+      if (!user) {
+        window.location.href = '/src/pages/login/index.html'
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
